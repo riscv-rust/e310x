@@ -1,6 +1,6 @@
 [package]
 name = "hifive1"
-version = "0.13.0"
+version = "0.14.0"
 repository = "https://github.com/riscv-rust/e310x"
 authors = ["David Craven <david@craven.ch>"]
 categories = ["embedded", "hardware-support", "no-std"]
@@ -12,7 +12,7 @@ rust-version = "1.79"
 
 [dependencies]
 critical-section = { workspace = true }
-e310x-hal = { path = "../e310x-hal", version = "0.12.0" }
+e310x-hal = { path = "../e310x-hal", version = "0.13.0" }
 nb = "1.0.0"
 riscv = { workspace = true }
 
