@@ -9,7 +9,7 @@ embassy-executor = { version = "0.9.1", features = [
     "arch-riscv32",
     "executor-thread",
 ] } #embassy executor for async tasks
-hifive1 = { path = "../hifive1", version = "0.13.0", features = [
+hifive1 = { path = "../hifive1", version = "0.14.0", features = [
     "board-hifive1-revb",
     "embassy",
 ] } # Change to your board

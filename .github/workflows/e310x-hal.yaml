@@ -12,8 +12,8 @@ jobs:
     strategy:
       matrix:
         # All generated code should be running on stable now, MRSV is 1.87.0
-        # We need to use 1.87.0 for Rust edition 2024 in heapless
-        toolchain: [ stable, nightly, 1.87.0 ]
+        # We need to use 1.88.0 for heapless
+        toolchain: [ stable, nightly, 1.88.0 ]
         include:
           # Nightly is only for reference and allowed to fail
           - toolchain: nightly

@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 
 ## [Unreleased]
 
+## [v0.14.0] - 2026-12-21
+
 - Bump MSRV to 1.82.0 required by `riscv`
 - Update `e310x-hal` dependency and adapt code
 - Add async feature flag to enable embedded-hal-async modules support

@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 
 ## [Unreleased]
 
+## [v0.13.0] - 2026-12-21
+
 ### Changed
 
 - Bump MSRV to 1.81.0 required by `riscv`
